@@ -1,0 +1,21 @@
+Customer: minal
+Address: jalvayu
+Payment Method: Credit Card
+Items Ordered:
+smartphone - ₹1200.0
+Total Price: ₹1200.0
+-------------------------
+Customer: minal
+Address: jalvayu
+Payment Method: Credit Card
+Items Ordered:
+smartphone - ₹1200.0
+Total Price: ₹1200.0
+-------------------------
+Customer: minal
+Address: jalvayu
+Payment Method: Credit Card
+Items Ordered:
+smartphone - ₹120000.0
+Total Price: ₹120000.0
+-------------------------
